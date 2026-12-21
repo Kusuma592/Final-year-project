@@ -1,0 +1,7 @@
+Class Index,Class Name,Training Images,Testing Images,Total Images
+0,Building,14923,3714,18637
+1,Barren Land,73397,18367,91764
+2,Trees,56809,14185,70994
+3,Grassland,50347,12596,62943
+4,Road,8192,2070,10262
+5,Water,120332,30068,150400

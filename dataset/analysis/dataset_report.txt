@@ -1,0 +1,39 @@
+SAT-6 DATASET ANALYSIS REPORT
+========================================
+Generated on: 2026-12-21
+
+1. DATASET OVERVIEW
+------------------------------
+Training images: 324000
+Testing images: 81000
+Total images: 405000
+
+2. IMAGE INFORMATION
+------------------------------
+Image dimensions: (28, 28, 4)
+Data type: uint8
+Pixel range: 0 to 255
+Image bands: 4 (RGB + NIR)
+
+3. CLASS INFORMATION
+------------------------------
+Number of classes: 6
+0 - Building: Train=14923, Test=3714, Total=18637
+1 - Barren Land: Train=73397, Test=18367, Total=91764
+2 - Trees: Train=56809, Test=14185, Total=70994
+3 - Grassland: Train=50347, Test=12596, Total=62943
+4 - Road: Train=8192, Test=2070, Total=10262
+5 - Water: Train=120332, Test=30068, Total=150400
+
+4. DATA QUALITY
+------------------------------
+Training NaN count: 0
+Testing NaN count: 0
+Training Inf count: 0
+Testing Inf count: 0
+Training one-hot labels: True
+Testing one-hot labels: True
+
+5. CONCLUSION
+------------------------------
+SAT-6 dataset loading, class mapping, class distribution and basic data quality inspection were performed.

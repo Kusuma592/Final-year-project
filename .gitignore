@@ -1,0 +1,14 @@
+dataset/raw/
+*.mat
+
+X_train_sat6.csv
+X_test_sat6.csv
+y_train_sat6.csv
+y_test_sat6.csv
+sat6annotations.csv
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+.ipynb_checkpoints/
