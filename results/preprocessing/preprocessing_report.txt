@@ -1,0 +1,34 @@
+SAT-6 PREPROCESSING AND SUPERPIXEL REPORT
+==================================================
+Generated on: 2026-12-22
+
+1. PREPROCESSING
+Original image: 28 x 28 x 4
+Padded image: 32 x 32 x 4
+Normalization: Pixel values divided by 255
+Spectral bands: RGB + NIR
+
+2. BASELINE ENCODING
+Method: Fixed 4 x 4 patch extraction
+Patches per image: 64
+Values per patch: 64
+Trainable projection to 9 features is performed later
+
+3. PROPOSED SLIC ENCODING
+Method: SLIC superpixel segmentation
+Target regions: 64
+Features per region: 9
+Features: 4 means, 4 standard deviations, 1 area
+Regions are spatially sorted and padded/truncated to 64
+
+4. SAVED DATASET SHAPES
+train_baseline_patches.npy: (324000, 64, 64)
+train_slic_features.npy: (324000, 64, 9)
+train_labels.npy: (324000, 6)
+test_baseline_patches.npy: (81000, 64, 64)
+test_slic_features.npy: (81000, 64, 9)
+test_labels.npy: (81000, 6)
+
+5. CONCLUSION
+Baseline patch tensors and proposed SLIC superpixel features were generated for downstream model experiments.
+Classification performance improvement has not yet been established.
