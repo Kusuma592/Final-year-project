@@ -1,4 +1,4 @@
-dataset/raw/
+qdataset/raw/
 *.mat
 
 X_train_sat6.csv
