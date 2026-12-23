@@ -1,0 +1,8 @@
+Branch: slic
+Input shape: (2, 64, 9)
+Quantum image feature shape: (2, 6)
+Classifier logits shape: (2, 6)
+Finite outputs: True
+Qubit count: 3
+Quantum circuit layers: 2
+Trainable parameters: 232
