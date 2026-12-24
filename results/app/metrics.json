@@ -1,0 +1,12 @@
+{
+    "baseline": {
+        "accuracy": null,
+        "training_time": null,
+        "parameters": null
+    },
+    "slic": {
+        "accuracy": null,
+        "training_time": null,
+        "parameters": null
+    }
+}

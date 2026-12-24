@@ -3,3 +3,5 @@ scipy
 matplotlib
 pandas
 scikit-image
+streamlit
+pillow
